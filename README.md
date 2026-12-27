@@ -1,6 +1,6 @@
 <div align="center" style="background-color: #0d1117; padding: 30px; border-radius: 12px;">
 
-### Agatha Harkness
+### Who's been messing up everything?
 
 <br>
 
@@ -8,6 +8,6 @@
 
 <br><br>
 
-**"And I... am Agatha."**
+**It's been Agatha All Along!!!**
 
 </div>
